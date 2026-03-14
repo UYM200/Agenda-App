@@ -1,0 +1,8 @@
+{
+"name":"Mi Agenda",
+"short_name":"Agenda",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#440E03"
+}

@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #440E03;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  background-color: #5a1a0a;
+  padding: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background-color: #fff;
+  color: #440E03;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+nav button:hover {
+  background-color: #f0d9d3;
+}
+
+main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+section {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #440E03;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #f0d9d3;
+  padding-bottom: 0.5rem;
+}
+
+#reloj {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #440E03;
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+#clima {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #faf5f4;
+  border-radius: 8px;
+}
+
+#clima h3 {
+  color: #440E03;
+  margin-bottom: 0.5rem;
+}
+
+#clima input {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+
+#clima button {
+  padding: 0.4rem 0.8rem;
+  background-color: #440E03;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#clima button:hover {
+  background-color: #5a1a0a;
+}
+
+#panelListas {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+#panelListas button {
+  padding: 0.4rem 0.8rem;
+  background-color: #440E03;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#panelListas button:hover {
+  background-color: #5a1a0a;
+}
+
+#panelListas input {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#tituloTarea, #fechaTarea, #horaTarea {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 0.25rem;
+}
+
+section > button,
+section > label + button {
+  padding: 0.4rem 0.8rem;
+  background-color: #440E03;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0.25rem;
+}
+
+#listaTareas {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+#listaTareas li {
+  padding: 0.8rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#listaTareas li.completada {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+#listaTareas li button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+}
+
+#calendar {
+  margin-top: 1rem;
+}
+
+#tiempoPomodoro {
+  font-size: 3rem;
+  text-align: center;
+  color: #440E03;
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+#pomodoro input[type="number"] {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 80px;
+  margin-left: 0.5rem;
+}
+
+#pomodoro button {
+  padding: 0.5rem 1rem;
+  background-color: #440E03;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0.25rem;
+}
+
+#pomodoro button:hover {
+  background-color: #5a1a0a;
+}
+
+footer {
+  background-color: #440E03;
+  color: white;
+  text-align: center;
+  padding: 0.8rem;
+  margin-top: auto;
+}
+
+body.dark {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.dark section {
+  background: #2a2a2a;
+}
+
+body.dark header,
+body.dark footer {
+  background-color: #2d0f08;
+}
+
+body.dark nav {
+  background-color: #3d1510;
+}
